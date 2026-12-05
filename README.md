@@ -12,6 +12,12 @@
 >
 > Diveroid is a trademark of its respective owner. This project is not affiliated with or endorsed by Diveroid. It only works with the housing's physical buttons; it does not talk to the Diveroid sensor or app.
 
+<p align="center">
+  <img src="docs/screenshots/camera.jpg" alt="촬영 화면 · Camera screen" width="640">
+  &nbsp;
+  <img src="docs/screenshots/start.jpg" alt="시작 화면 · Start screen" width="176">
+</p>
+
 ---
 
 ## 한국어
