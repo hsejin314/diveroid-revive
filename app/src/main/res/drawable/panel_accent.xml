@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- 어두운 패널 + 왼쪽 3dp 시안 줄. gravity/width 가 없으면 줄 레이어가 패널 전체로 늘어남 (v0.7.1 까지의 버그) -->
 <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
     <item><shape android:shape="rectangle"><solid android:color="@color/panel" /></shape></item>
-    <item android:right="-1dp" android:top="0dp" android:bottom="0dp"><shape android:shape="rectangle"><solid android:color="@color/accent" /><size android:width="3dp" /></shape></item>
+    <item android:width="3dp" android:gravity="start|fill_vertical"><shape android:shape="rectangle"><solid android:color="@color/accent" /></shape></item>
 </layer-list>

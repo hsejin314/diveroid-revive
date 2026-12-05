@@ -18,8 +18,8 @@ android {
         applicationId = "com.sejin.diveroidrevive"
         minSdk = 30          // Galaxy S23 FE / S23 Ultra (Android 13+)
         targetSdk = 35
-        versionCode = 9
-        versionName = "0.7.1"
+        versionCode = 10
+        versionName = "0.7.2"
     }
 
     signingConfigs {
